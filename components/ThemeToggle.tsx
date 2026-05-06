@@ -23,7 +23,7 @@ export function ThemeToggle() {
         className={[
           "absolute top-1 h-7 w-7 rounded-full bg-amber transition-transform duration-300",
           "shadow-[0_2px_8px_-2px_rgb(var(--amber)/0.6)]",
-          isDark ? "translate-x-[34px]" : "translate-x-1",
+          isDark ? "translate-x-1" : "translate-x-[-30px]",
           mounted ? "opacity-100" : "opacity-0",
         ].join(" ")}
       />
