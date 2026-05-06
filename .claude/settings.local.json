@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Recurse -Name)",
+      "Bash(Select-Object -First 100)",
+      "PowerShell(Get-ChildItem -Recurse -Name -File | Where-Object { $_ -notmatch \"node_modules|\\\\.next|\\\\.git\" })",
+      "Bash(npm run *)",
+      "Bash(Start-Sleep -Seconds 5)",
+      "Bash(curl -s -X POST http://localhost:3000/api/pay -H \"Content-Type: application/json\" -d '{\"transactionId\":\"test-001\",\"attempt\":1,\"amount\":100,\"currency\":\"USD\",\"card\":{\"last4\":\"4242\",\"brand\":\"visa\",\"holder\":\"John Doe\"}}')",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(curl -s http://localhost:3001)",
+      "Bash(git add *)"
+    ]
+  }
+}
